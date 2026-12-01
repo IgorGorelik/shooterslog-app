@@ -1,0 +1,202 @@
+{
+ "chapters": [
+  {
+   "id": "start",
+   "title": {
+    "ru": "Первый запуск",
+    "en": "First launch",
+    "he": "הפעלה ראשונה"
+   },
+   "file": {
+    "en": "v/start-en.mp4",
+    "ru": "v/start-ru.mp4",
+    "he": "v/start-he.mp4"
+   },
+   "seconds": {
+    "en": 91,
+    "ru": 103,
+    "he": 100
+   }
+  },
+  {
+   "id": "session",
+   "title": {
+    "ru": "Тренировка",
+    "en": "A session",
+    "he": "אימון"
+   },
+   "file": {
+    "en": "v/session-en.mp4",
+    "ru": "v/session-ru.mp4",
+    "he": "v/session-he.mp4"
+   },
+   "seconds": {
+    "en": 124,
+    "ru": 134,
+    "he": 129
+   }
+  },
+  {
+   "id": "watch",
+   "title": {
+    "ru": "С часов",
+    "en": "On the watch",
+    "he": "מהשעון"
+   },
+   "file": {
+    "en": "v/watch-en.mp4",
+    "ru": "v/watch-ru.mp4",
+    "he": "v/watch-he.mp4"
+   },
+   "seconds": {
+    "en": 77,
+    "ru": 83,
+    "he": 74
+   }
+  },
+  {
+   "id": "autocount",
+   "title": {
+    "ru": "Автосчёт (бета)",
+    "en": "Auto count (beta)",
+    "he": "ספירה אוטומטית (בטא)"
+   },
+   "file": {
+    "en": "v/autocount-en.mp4",
+    "ru": "v/autocount-ru.mp4",
+    "he": "v/autocount-he.mp4"
+   },
+   "seconds": {
+    "en": 74,
+    "ru": 98,
+    "he": 91
+   }
+  },
+  {
+   "id": "ammo",
+   "title": {
+    "ru": "Патроны и чистка",
+    "en": "Ammo and cleaning",
+    "he": "תחמושת וניקוי"
+   },
+   "file": {
+    "en": "v/ammo-en.mp4",
+    "ru": "v/ammo-ru.mp4",
+    "he": "v/ammo-he.mp4"
+   },
+   "seconds": {
+    "en": 104,
+    "ru": 99,
+    "he": 99
+   }
+  },
+  {
+   "id": "log",
+   "title": {
+    "ru": "Дневник и аналитика",
+    "en": "Log and analytics",
+    "he": "יומן וניתוח"
+   },
+   "file": {
+    "en": "v/log-en.mp4",
+    "ru": "v/log-ru.mp4",
+    "he": "v/log-he.mp4"
+   },
+   "seconds": {
+    "en": 39,
+    "ru": 40,
+    "he": 40
+   }
+  },
+  {
+   "id": "matches",
+   "title": {
+    "ru": "Соревнования",
+    "en": "Matches",
+    "he": "תחרויות"
+   },
+   "file": {
+    "en": "v/matches-en.mp4",
+    "ru": "v/matches-ru.mp4",
+    "he": "v/matches-he.mp4"
+   },
+   "seconds": {
+    "en": 100,
+    "ru": 115,
+    "he": 112
+   }
+  },
+  {
+   "id": "friends",
+   "title": {
+    "ru": "Друзья и соперники",
+    "en": "Friends and rivals",
+    "he": "חברים ויריבים"
+   },
+   "file": {
+    "en": "v/friends-en.mp4",
+    "ru": "v/friends-ru.mp4",
+    "he": "v/friends-he.mp4"
+   },
+   "seconds": {
+    "en": 47,
+    "ru": 52,
+    "he": 49
+   }
+  },
+  {
+   "id": "video",
+   "title": {
+    "ru": "Видео",
+    "en": "Video",
+    "he": "וידאו"
+   },
+   "file": {
+    "en": "v/video-en.mp4",
+    "ru": "v/video-ru.mp4",
+    "he": "v/video-he.mp4"
+   },
+   "seconds": {
+    "en": 67,
+    "ru": 68,
+    "he": 70
+   }
+  },
+  {
+   "id": "tv",
+   "title": {
+    "ru": "Apple TV",
+    "en": "Apple TV",
+    "he": "Apple TV"
+   },
+   "file": {
+    "en": "v/tv-en.mp4",
+    "ru": "v/tv-ru.mp4",
+    "he": "v/tv-he.mp4"
+   },
+   "seconds": {
+    "en": 74,
+    "ru": 72,
+    "he": 70
+   }
+  },
+  {
+   "id": "settings",
+   "title": {
+    "ru": "Настройки",
+    "en": "Settings",
+    "he": "הגדרות"
+   },
+   "file": {
+    "en": "v/settings-en.mp4",
+    "ru": "v/settings-ru.mp4",
+    "he": "v/settings-he.mp4"
+   },
+   "seconds": {
+    "en": 93,
+    "ru": 115,
+    "he": 100
+   }
+  }
+ ]
+}
