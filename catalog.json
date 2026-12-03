@@ -13,10 +13,11 @@
     "he": "v/start-he.mp4"
    },
    "seconds": {
-    "en": 91,
-    "ru": 103,
+    "en": 90,
+    "ru": 95,
     "he": 100
-   }
+   },
+   "device": "iphone"
   },
   {
    "id": "session",
@@ -31,10 +32,11 @@
     "he": "v/session-he.mp4"
    },
    "seconds": {
-    "en": 124,
-    "ru": 134,
-    "he": 129
-   }
+    "en": 117,
+    "ru": 117,
+    "he": 128
+   },
+   "device": "iphone"
   },
   {
    "id": "watch",
@@ -49,10 +51,11 @@
     "he": "v/watch-he.mp4"
    },
    "seconds": {
-    "en": 77,
-    "ru": 83,
-    "he": 74
-   }
+    "en": 73,
+    "ru": 75,
+    "he": 73
+   },
+   "device": "watch"
   },
   {
    "id": "autocount",
@@ -67,10 +70,11 @@
     "he": "v/autocount-he.mp4"
    },
    "seconds": {
-    "en": 74,
-    "ru": 98,
-    "he": 91
-   }
+    "en": 40,
+    "ru": 42,
+    "he": 40
+   },
+   "device": "watch"
   },
   {
    "id": "ammo",
@@ -85,10 +89,11 @@
     "he": "v/ammo-he.mp4"
    },
    "seconds": {
-    "en": 104,
-    "ru": 99,
-    "he": 99
-   }
+    "en": 54,
+    "ru": 54,
+    "he": 54
+   },
+   "device": "iphone"
   },
   {
    "id": "log",
@@ -105,8 +110,9 @@
    "seconds": {
     "en": 39,
     "ru": 40,
-    "he": 40
-   }
+    "he": 39
+   },
+   "device": "iphone"
   },
   {
    "id": "matches",
@@ -121,10 +127,11 @@
     "he": "v/matches-he.mp4"
    },
    "seconds": {
-    "en": 100,
-    "ru": 115,
-    "he": 112
-   }
+    "en": 94,
+    "ru": 100,
+    "he": 94
+   },
+   "device": "iphone"
   },
   {
    "id": "friends",
@@ -139,10 +146,11 @@
     "he": "v/friends-he.mp4"
    },
    "seconds": {
-    "en": 47,
-    "ru": 52,
-    "he": 49
-   }
+    "en": 35,
+    "ru": 37,
+    "he": 37
+   },
+   "device": "iphone"
   },
   {
    "id": "video",
@@ -157,10 +165,11 @@
     "he": "v/video-he.mp4"
    },
    "seconds": {
-    "en": 67,
-    "ru": 68,
-    "he": 70
-   }
+    "en": 72,
+    "ru": 71,
+    "he": 69
+   },
+   "device": "ipad"
   },
   {
    "id": "tv",
@@ -175,10 +184,11 @@
     "he": "v/tv-he.mp4"
    },
    "seconds": {
-    "en": 74,
-    "ru": 72,
-    "he": 70
-   }
+    "en": 52,
+    "ru": 48,
+    "he": 48
+   },
+   "device": "tv"
   },
   {
    "id": "settings",
@@ -193,10 +203,68 @@
     "he": "v/settings-he.mp4"
    },
    "seconds": {
-    "en": 93,
-    "ru": 115,
-    "he": 100
-   }
+    "en": 49,
+    "ru": 49,
+    "he": 47
+   },
+   "device": "iphone"
+  },
+  {
+   "id": "calendar",
+   "title": {
+    "ru": "Календарь",
+    "en": "Calendar",
+    "he": "יומן"
+   },
+   "file": {
+    "en": "v/calendar-en.mp4",
+    "ru": "v/calendar-ru.mp4",
+    "he": "v/calendar-he.mp4"
+   },
+   "seconds": {
+    "en": 60,
+    "ru": 61,
+    "he": 60
+   },
+   "device": "iphone"
+  },
+  {
+   "id": "places",
+   "title": {
+    "ru": "Тиры, занятия, оружие",
+    "en": "Ranges, activities, guns",
+    "he": "מטווחים, פעילויות, נשק"
+   },
+   "file": {
+    "en": "v/places-en.mp4",
+    "ru": "v/places-ru.mp4",
+    "he": "v/places-he.mp4"
+   },
+   "seconds": {
+    "en": 70,
+    "ru": 65,
+    "he": 66
+   },
+   "device": "iphone"
+  },
+  {
+   "id": "mac",
+   "title": {
+    "ru": "Mac и iPad",
+    "en": "Mac and iPad",
+    "he": "Mac ו־iPad"
+   },
+   "file": {
+    "en": "v/mac-en.mp4",
+    "ru": "v/mac-ru.mp4",
+    "he": "v/mac-he.mp4"
+   },
+   "seconds": {
+    "en": 49,
+    "ru": 51,
+    "he": 51
+   },
+   "device": "mac"
   }
  ]
 }
