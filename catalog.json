@@ -265,6 +265,25 @@
     "he": 51
    },
    "device": "mac"
+  },
+  {
+   "id": "editor",
+   "title": {
+    "ru": "Ролик на Mac",
+    "en": "Video on the Mac",
+    "he": "סרטון ב־Mac"
+   },
+   "file": {
+    "en": "v/editor-en.mp4",
+    "ru": "v/editor-ru.mp4",
+    "he": "v/editor-he.mp4"
+   },
+   "seconds": {
+    "en": 67,
+    "ru": 64,
+    "he": 68
+   },
+   "device": "mac"
   }
  ]
 }
