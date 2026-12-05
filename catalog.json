@@ -134,6 +134,25 @@
    "device": "iphone"
   },
   {
+   "id": "analytics",
+   "title": {
+    "ru": "Аналитика соревнований",
+    "en": "Match analytics",
+    "he": "ניתוח תחרויות"
+   },
+   "file": {
+    "en": "v/analytics-en.mp4",
+    "ru": "v/analytics-ru.mp4",
+    "he": "v/analytics-he.mp4"
+   },
+   "seconds": {
+    "en": 33,
+    "ru": 33,
+    "he": 33
+   },
+   "device": "iphone"
+  },
+  {
    "id": "friends",
    "title": {
     "ru": "Друзья и соперники",
@@ -263,6 +282,25 @@
     "en": 51,
     "ru": 51,
     "he": 51
+   },
+   "device": "mac"
+  },
+  {
+   "id": "macmatch",
+   "title": {
+    "ru": "Разбор матча на Mac",
+    "en": "Match review on Mac",
+    "he": "ניתוח תחרות ב־Mac"
+   },
+   "file": {
+    "en": "v/macmatch-en.mp4",
+    "ru": "v/macmatch-ru.mp4",
+    "he": "v/macmatch-he.mp4"
+   },
+   "seconds": {
+    "en": 21,
+    "ru": 21,
+    "he": 21
    },
    "device": "mac"
   },
