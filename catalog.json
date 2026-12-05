@@ -13,9 +13,9 @@
     "he": "v/start-he.mp4"
    },
    "seconds": {
-    "en": 90,
-    "ru": 95,
-    "he": 100
+    "en": 77,
+    "ru": 81,
+    "he": 81
    },
    "device": "iphone"
   },
@@ -32,9 +32,9 @@
     "he": "v/session-he.mp4"
    },
    "seconds": {
-    "en": 117,
-    "ru": 117,
-    "he": 128
+    "en": 88,
+    "ru": 90,
+    "he": 88
    },
    "device": "iphone"
   },
@@ -51,9 +51,9 @@
     "he": "v/watch-he.mp4"
    },
    "seconds": {
-    "en": 73,
-    "ru": 75,
-    "he": 73
+    "en": 61,
+    "ru": 64,
+    "he": 60
    },
    "device": "watch"
   },
@@ -70,8 +70,8 @@
     "he": "v/autocount-he.mp4"
    },
    "seconds": {
-    "en": 40,
-    "ru": 42,
+    "en": 39,
+    "ru": 41,
     "he": 40
    },
    "device": "watch"
@@ -91,7 +91,7 @@
    "seconds": {
     "en": 54,
     "ru": 54,
-    "he": 54
+    "he": 55
    },
    "device": "iphone"
   },
@@ -108,9 +108,9 @@
     "he": "v/log-he.mp4"
    },
    "seconds": {
-    "en": 39,
-    "ru": 40,
-    "he": 39
+    "en": 36,
+    "ru": 37,
+    "he": 36
    },
    "device": "iphone"
   },
@@ -127,9 +127,9 @@
     "he": "v/matches-he.mp4"
    },
    "seconds": {
-    "en": 94,
-    "ru": 100,
-    "he": 94
+    "en": 59,
+    "ru": 59,
+    "he": 59
    },
    "device": "iphone"
   },
@@ -165,9 +165,9 @@
     "he": "v/video-he.mp4"
    },
    "seconds": {
-    "en": 72,
-    "ru": 71,
-    "he": 69
+    "en": 49,
+    "ru": 49,
+    "he": 50
    },
    "device": "ipad"
   },
@@ -184,9 +184,9 @@
     "he": "v/tv-he.mp4"
    },
    "seconds": {
-    "en": 52,
-    "ru": 48,
-    "he": 48
+    "en": 53,
+    "ru": 50,
+    "he": 49
    },
    "device": "tv"
   },
@@ -204,7 +204,7 @@
    },
    "seconds": {
     "en": 49,
-    "ru": 49,
+    "ru": 48,
     "he": 47
    },
    "device": "iphone"
@@ -260,7 +260,7 @@
     "he": "v/mac-he.mp4"
    },
    "seconds": {
-    "en": 49,
+    "en": 51,
     "ru": 51,
     "he": 51
    },
@@ -279,9 +279,9 @@
     "he": "v/editor-he.mp4"
    },
    "seconds": {
-    "en": 67,
-    "ru": 64,
-    "he": 68
+    "en": 64,
+    "ru": 63,
+    "he": 65
    },
    "device": "mac"
   }
