@@ -30,6 +30,9 @@
     $$('a[data-apple]').forEach(a => { a.href = a.dataset[mine]; });
   }
 
+  // The other apps: the App Store is of no use on Android.
+  if (mine === 'android') $$('.rail [data-site]').forEach(a => { a.href = a.dataset.site; });
+
   // The bay: three targets, a timer, the IPSC count.
   let shots = [], wave = () => {};
   const timer = $('.timer');
