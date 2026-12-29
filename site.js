@@ -212,7 +212,7 @@
 
   // The holidays of the reader's language and country, from FestiveKit; nothing at all on an ordinary day.
   if (window.Festive && $('.range')) {
-    const fest = Festive.start({ hero: $('.range'), caps: '.timer', words: 'h1, .lead, .facts', holiday: q.get('holiday') || undefined });
+    const fest = Festive.start({ hero: $('.range'), caps: '.timer', words: 'h1, .lead, .facts', page: 'main section:not(.range) .wrap, .rail, footer > .wrap', holiday: q.get('holiday') || undefined });
     if (fest.holiday) {
       const keys = [$('.top .ghost'), null].map(before => {
         const b = document.createElement('button'); b.className = 'ghost fest'; b.type = 'button'; b.setAttribute('role', 'switch'); b.append(fest.label, document.createElement('i'));
