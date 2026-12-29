@@ -30,8 +30,8 @@
     $$('a[data-apple]').forEach(a => { a.href = a.dataset[mine]; });
   }
 
-  // The other apps: the App Store is of no use on Android.
-  if (mine === 'android') $$('.rail [data-site]').forEach(a => { a.href = a.dataset.site; });
+  // An item of the menu that leads to a place on this page has to put the menu away itself.
+  $('#menu')?.addEventListener('click', e => { if (e.target.closest('a')) $('#menu').hidePopover?.(); });
 
   // The bay: three targets, a timer, the IPSC count.
   let shots = [], wave = () => {};
@@ -141,7 +141,9 @@
     };
     const clear = () => { root.classList.remove('seek'); $('.found').hidden = true; seekbox.value = ''; };
     const go = () => {
-      const name = decodeURIComponent(location.hash.slice(1)); clear();
+      const name = decodeURIComponent(location.hash.slice(1));
+      if (name === 'apps') return; // the shelf under the page: the open chapter stays
+      clear();
       if (all.includes(name)) { set(name, true); open(null); return; }
       const x = /^[a-z0-9-]+$/.test(name) && document.getElementById(name), c = x && x.closest('.chap');
       if (!c) return open(null);
